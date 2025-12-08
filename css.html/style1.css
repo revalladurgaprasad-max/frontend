@@ -1,0 +1,38 @@
+body{
+    font-family: Arial;
+    font-size: 20px;
+    font-weight: 500;
+    font-style: italic;
+    background-color: aqua;
+}
+.title{
+    text-align: center;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+    gap: 20px;
+}
+.card{
+    background: white;
+    width: 200px;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 15px
+    rgba(0,0,0,0.1);
+}
+.card img{
+    width: 100%;
+    border-radius: 10px;
+    
+}
+button{
+    margin-top: 10px;
+    padding: 10px;
+    width: 100%;
+    border: none;
+    background: rgb(11, 50, 148);
+    cursor: pointer;
+}

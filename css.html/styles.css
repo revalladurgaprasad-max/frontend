@@ -1,0 +1,62 @@
+body{
+    font-style: oblique;
+    margin: 0;
+    font-size: 20px;
+    color: rgb(189, 195, 153);
+    background-color:rgb(90, 59, 61);
+}
+
+    
+h1{
+    font-size: 3rem;
+    color: white
+}
+headerh1{
+    color: white;
+}
+header{
+    height: 100vh;
+    color: white;
+    background-color: blue;}
+    textarea :-ms-input-placeholder
+.button{
+    height: 30px;
+    width: 100px;
+    border: 0px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.button:hover{
+    background-color: violet;
+}
+header h1{
+    margin:0;
+}
+section{
+    height: 100vh;
+    border: 1px solid gray;
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+img{
+    height: 200px;
+}
+main{
+    padding: 20px;
+}
+    .submit{
+    height: 30px;
+    width: 100px;
+    border: 0px;
+    border-radius: 10px;
+    cursor: pointer;    
+    }
+    .submit:hover{
+        background-color: green;
+    }
+    input{
+        border: 5px;
+        border-radius: 3px;
+        border-color: aquamarine;
+    }
+    

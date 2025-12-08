@@ -1,0 +1,129 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-image: url(dark.jpg);
+    color: black;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 100px 0px 50px;
+    align-items: center;
+}
+.links{
+    display: flex;
+    list-style: none;
+    gap: 50px;
+font-weight: 300;
+    font-size: 20px;
+    color: rgb(18, 248, 240);
+}
+.logo{
+    color: rgb(0, 195, 255);
+    font-size: 20px;
+    font-weight: 600;
+}
+.icons{
+        display: flex;
+        gap: 30px;
+        color: rgb(0, 200, 255);
+    }
+    .hero{
+        display: flex;
+        padding: 100px;
+        color: orange;
+        
+    }
+    .left{
+        display: flex;
+        flex-direction: column;
+        padding-left: 240px;
+        
+    }
+    .left1{
+        font-size: 30px;
+        font-style: italic;
+    }
+    .left2{
+        font-size: 80px;
+        font-weight: 600;
+        font-style: italic;
+    }
+    .left3{
+        font-size: 30px;
+        font-style: italic;
+        margin-bottom: 15px;
+    }
+    .left4{
+        border: 2px solid white;
+        padding: 5px 15px;
+        border-radius: 30px;
+        gap: 20px;
+    }
+    #food{
+        background: url(chicken.jpg);
+        width: 250px;
+        height: 250px;
+        background-size: cover;
+        gap: 20px;
+        margin-top: 40px;
+        margin-left: 50px;}
+        .food{
+
+        
+        border: 2px solid whitesmoke;
+        border: 50px;}
+        .items {
+            display: flex;
+            padding: 150px;
+            margin-top: -50px;
+            gap: 20px;
+            
+    
+            
+        }
+        #food1{
+border: 2px solid white;
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+
+        }
+        #food2{
+border: 2px solid white;
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        }
+        #food3{
+border: 2px solid white;
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        }
+        #food4 {
+            border: 2px solid white;
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        }
+        #food1{
+            background-image: url(pizza.jpg);
+            background-size: cover;
+        }
+        #food2{
+            background-image: url(chicken.jpg);
+            background-size: cover;
+        }
+#food3{
+            background-image: url(burger.jpg);
+            background-size: cover;
+        }
+#food4{
+            background-image: url(pizza.jpg);
+            background-size: cover;
+        }
+        
+
+
+    
